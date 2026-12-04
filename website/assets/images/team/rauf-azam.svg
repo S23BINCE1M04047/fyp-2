@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070d"/>
+      <stop offset="50%" stop-color="#0c1626"/>
+      <stop offset="100%" stop-color="#080f1d"/>
+    </linearGradient>
+    <linearGradient id="grid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  
+  <!-- Aerospace Grid Overlay -->
+  <g stroke="rgba(32, 197, 232, 0.08)" stroke-width="1">
+    <line x1="0" y1="150" x2="600" y2="150"/>
+    <line x1="0" y1="300" x2="600" y2="300"/>
+    <line x1="0" y1="450" x2="600" y2="450"/>
+    <line x1="150" y1="0" x2="150" y2="600"/>
+    <line x1="300" y1="0" x2="300" y2="600"/>
+    <line x1="450" y1="0" x2="450" y2="600"/>
+  </g>
+
+  <!-- Reticle & Tech Elements -->
+  <circle cx="300" cy="300" r="168.00000000000003" fill="none" stroke="#38bdf8" stroke-opacity="0.2" stroke-dasharray="4,4"/>
+  <circle cx="300" cy="300" r="6" fill="#38bdf8"/>
+  <line x1="280" y1="300" x2="320" y2="300" stroke="#38bdf8" stroke-width="1.5"/>
+  <line x1="300" y1="280" x2="300" y2="320" stroke="#38bdf8" stroke-width="1.5"/>
+
+  <!-- Typography -->
+  <text x="300" y="380" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="20" font-weight="700" fill="#f0f4f8" letter-spacing="2">RAUF AZAM</text>
+  <text x="300" y="410" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#38bdf8" letter-spacing="1.5">PROJECT DEVELOPER / RESEARCHER</text>
+  <text x="300" y="576" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#475569" letter-spacing="2">AEGIS-7 AUTONOMOUS AEROSPACE PLATFORM</text>
+</svg>

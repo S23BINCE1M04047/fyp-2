@@ -1,0 +1,74 @@
+{
+  "id": "TRL-MWNUNQHL-EXP-A-NOMINAL",
+  "scenarioId": "SCENARIO_A",
+  "scenario": {
+    "id": "SCENARIO_A",
+    "code": "EXP-A-NOMINAL",
+    "name": "Nominal Perimeter Patrol",
+    "category": "BASELINE",
+    "description": "Baseline four-waypoint surveillance patrol under nominal environmental and RF conditions. Validates normal kinematic steering, nominal battery consumption, and zero-fault state transitions.",
+    "durationSec": 30,
+    "targetRouteId": "ROUTE-PERIMETER-ALPHA",
+    "initialBatteryPercent": 100,
+    "initialRFProfile": "NORMAL",
+    "plannedEvents": [
+      {
+        "timeSec": 2,
+        "type": "STATE_CHANGE",
+        "state": "READY",
+        "note": "Pre-flight system checks complete"
+      },
+      {
+        "timeSec": 4,
+        "type": "STATE_CHANGE",
+        "state": "MISSION_ACTIVE",
+        "note": "Autopilot launches perimeter patrol"
+      },
+      {
+        "timeSec": 15,
+        "type": "WAYPOINT_ADVANCE",
+        "note": "Drone reaches Waypoint Bravo"
+      },
+      {
+        "timeSec": 26,
+        "type": "STATE_CHANGE",
+        "state": "RETURN_HOME",
+        "note": "Patrol route complete; commanding Return-To-Home"
+      },
+      {
+        "timeSec": 29,
+        "type": "STATE_CHANGE",
+        "state": "MISSION_COMPLETE",
+        "note": "Safe landing at Home Base"
+      }
+    ],
+    "expectedOutcomes": {
+      "minCompletionPct": 90,
+      "expectedFailsafes": 0,
+      "targetState": "MISSION_COMPLETE",
+      "maxPacketLossPct": 0
+    }
+  },
+  "status": "ABORTED",
+  "startTime": "2026-11-19T17:54:22.809Z",
+  "timestamp": "2026-11-19T17:54:22.809Z",
+  "durationSec": 30,
+  "elapsedSec": 0,
+  "timeScale": 1,
+  "telemetryLog": [],
+  "eventsLog": [],
+  "executedEventIndices": {},
+  "failsafesCount": 0,
+  "recoveryStartMs": null,
+  "recoveryDurationMs": 0,
+  "endTime": "2026-11-19T17:54:22.825Z",
+  "finalState": "MISSION_COMPLETE",
+  "summaryMetrics": {
+    "completionRatePct": 0,
+    "failsafesTriggered": 0,
+    "meanTimeToRecoverySec": null,
+    "avgPacketLossPct": 0,
+    "energyConsumedWh": 0,
+    "finalHealthPct": 100
+  }
+}

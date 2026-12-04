@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technology — AEGIS-7</title>
+  <meta name="description" content="Explore the technical architecture behind AEGIS-7: AI computer vision, autonomous navigation, RF resilience, 3D simulation, and mission analytics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/website/css/aegis.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <div class="nav-brand-icon">A7</div>
+        <span class="nav-brand-text">AEGIS-7</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/technology" class="active">Technology</a></li>
+        <li><a href="/team">Our Team</a></li>
+        <li><a href="/future">Future</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/simulation" class="nav-cta">Enter Simulation →</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="section section-darker" style="padding-top: calc(var(--nav-height) + 80px);">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">Platform Architecture</span>
+        <h1 class="section-heading">Engineered Around Intelligence</h1>
+        <div class="section-divider"></div>
+        <p class="section-subheading">
+          AEGIS-7 integrates multiple technical domains into a connected simulation platform. Each subsystem communicates in real-time to create a cohesive mission environment.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI & Computer Vision -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">01 — Perception</span>
+        <h2 class="section-heading" style="font-size: clamp(28px, 4vw, 42px);">AI &amp; Computer Vision</h2>
+        <p class="section-desc" style="margin-top: 16px;">
+          The platform uses TensorFlow.js-powered BlazeFace models for real-time face detection and classification directly within the browser. A 32-dimensional normalized biometric template vector enables local-first identity matching without transmitting data to external servers.
+        </p>
+        <div class="capabilities-grid" style="margin-top: 40px;">
+          <div class="capability-card">
+            <span class="capability-num">01</span>
+            <h3 class="capability-title">Real-Time Face Detection</h3>
+            <p class="capability-desc">WebGL-accelerated BlazeFace model running inference at high frame rates with adjustable confidence thresholds and automatic evidence capture.</p>
+          </div>
+          <div class="capability-card">
+            <span class="capability-num">02</span>
+            <h3 class="capability-title">Biometric Template Matching</h3>
+            <p class="capability-desc">Geometric landmark descriptor and grayscale intensity histogram combined into a normalized 32-dimension vector. Cosine similarity scoring with configurable match thresholds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Autonomous Navigation -->
+  <section class="section section-darker">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">02 — Navigation</span>
+        <h2 class="section-heading" style="font-size: clamp(28px, 4vw, 42px);">Autonomous Navigation</h2>
+        <p class="section-desc" style="margin-top: 16px;">
+          Two distinct flight modes provide comprehensive mission control. Automatic patrol follows predefined waypoint sequences with autonomous heading steering. Manual control enables click-to-navigate with smooth, non-teleporting kinematic movement.
+        </p>
+        <div class="capabilities-grid" style="margin-top: 40px;">
+          <div class="capability-card">
+            <span class="capability-num">A</span>
+            <h3 class="capability-title">Automatic Patrol</h3>
+            <p class="capability-desc">Sequential waypoint navigation with dynamic speed scaling, geofence awareness, and autonomous threat avoidance. Resume-after-incident capability.</p>
+          </div>
+          <div class="capability-card">
+            <span class="capability-num">B</span>
+            <h3 class="capability-title">Manual Control</h3>
+            <p class="capability-desc">Click-to-move navigation on the tactical map. Smooth kinematic interpolation, continuous heading updates, and real-time destination tracking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Telemetry & 3D Simulation -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">03 — Visualization</span>
+        <h2 class="section-heading" style="font-size: clamp(28px, 4vw, 42px);">Telemetry &amp; 3D Simulation</h2>
+        <p class="section-desc" style="margin-top: 16px;">
+          A synchronized Three.js WebGL digital twin renders the operational environment in real-time. The 3D simulator includes volumetric geofence boundaries, missile trajectory visualization, subsystem damage effects, and five professional camera perspectives.
+        </p>
+        <div class="capabilities-grid" style="margin-top: 40px;">
+          <div class="capability-card">
+            <span class="capability-num">3D</span>
+            <h3 class="capability-title">Flight Simulation Engine</h3>
+            <p class="capability-desc">Kinematic physics with speed-proportional pitch, turn-proportional banking, propeller dynamics, and geographic coordinate mapping. Five camera modes: Top-Down, Follow, FPV, Free, and Side View.</p>
+          </div>
+          <div class="capability-card">
+            <span class="capability-num">2D</span>
+            <h3 class="capability-title">Tactical Map Interface</h3>
+            <p class="capability-desc">Full-screen zone and mission control with interactive geofence visualization, waypoint markers, drone movement trails, RF interference zones, and real-time event notifications.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RF Resilience -->
+  <section class="section section-darker">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">04 — Resilience</span>
+        <h2 class="section-heading" style="font-size: clamp(28px, 4vw, 42px);">Communication Resilience</h2>
+        <p class="section-desc" style="margin-top: 16px;">
+          The RF resilience engine simulates multi-band communication across 5.8 GHz, 2.4 GHz, and 900 MHz frequencies. Hostile jamming triggers automatic frequency blacklisting, escape route computation, and a five-step autonomous recovery sequence.
+        </p>
+        <div class="tech-flow" style="margin-top: 40px;">
+          <div class="tech-flow-step">
+            <div class="tech-flow-num">01</div>
+            <div class="tech-flow-title">Detection</div>
+            <div class="tech-flow-desc">Signal degradation analysis identifies jamming on the active frequency band.</div>
+          </div>
+          <div class="tech-flow-step">
+            <div class="tech-flow-num">02</div>
+            <div class="tech-flow-title">Blacklist</div>
+            <div class="tech-flow-desc">Compromised frequency is blacklisted. System switches to the next available band.</div>
+          </div>
+          <div class="tech-flow-step">
+            <div class="tech-flow-num">03</div>
+            <div class="tech-flow-title">Escape</div>
+            <div class="tech-flow-desc">Safe escape waypoint calculated with clearance radius from the hostile zone.</div>
+          </div>
+          <div class="tech-flow-step">
+            <div class="tech-flow-num">04</div>
+            <div class="tech-flow-title">Recovery</div>
+            <div class="tech-flow-desc">Link restoration confirmed. Incident logged with MTTR metrics to the database.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Protocols -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">05 — Safety</span>
+        <h2 class="section-heading" style="font-size: clamp(28px, 4vw, 42px);">Emergency &amp; Safety Protocols</h2>
+        <p class="section-desc" style="margin-top: 16px;">
+          AEGIS-7 implements a dual-failure self-destruction protocol that activates only when both conditions are met: 100% subsystem damage AND complete communication blackout. Single-condition events trigger emergency landing or failsafe return-to-home instead.
+        </p>
+        <div class="capabilities-grid" style="margin-top: 40px;">
+          <div class="capability-card">
+            <span class="capability-num">⚠</span>
+            <h3 class="capability-title">Damage Simulation</h3>
+            <p class="capability-desc">Progressive subsystem fault injection with motor degradation, GPS spoofing drift, and sensor failures. Damage percentage inversely linked to health with strict mathematical complementarity.</p>
+          </div>
+          <div class="capability-card">
+            <span class="capability-num">⊘</span>
+            <h3 class="capability-title">Self-Destruction Protocol</h3>
+            <p class="capability-desc">10-second operator countdown with abort capability. Automatic trigger requires dual-failure gate. Operator-initiated sequences are always abortable. Automatic sequences are non-abortable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Analytics -->
+  <section class="section section-darker">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">06 — Analytics</span>
+        <h2 class="section-heading" style="font-size: clamp(28px, 4vw, 42px);">Research &amp; Analytics</h2>
+        <p class="section-desc" style="margin-top: 16px;">
+          The platform includes a research experiment framework with configurable benchmark scenarios, automated trial execution, CV performance metrics (precision, recall, F1, mAP), and exportable datasets in CSV, JSON, and HTML report formats.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-dark cta-banner">
+    <div class="container reveal">
+      <span class="section-label">Experience the Technology</span>
+      <h2 class="cta-heading">See It In Action</h2>
+      <p class="cta-desc">Launch the AEGIS-7 simulation environment and explore every subsystem through the interactive command-and-control interface.</p>
+      <a href="/simulation" class="btn-primary-lg">Launch AEGIS-7 Simulator →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-text">AEGIS-7</div>
+          <p class="footer-brand-desc">AI-Driven Surveillance Drone with Jamming Resilience and Self-Destruction Protocol.</p>
+        </div>
+        <div>
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/technology">Technology</a></li>
+            <li><a href="/team">Our Team</a></li>
+            <li><a href="/future">Future</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/simulation">Enter Simulation</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Contact</div>
+          <div class="footer-contact-line"><a href="tel:+923334968413">+92 333 4968413</a></div>
+          <div class="footer-contact-line"><a href="mailto:amannizami60@gmail.com">amannizami60@gmail.com</a></div>
+          <div class="footer-contact-line" style="margin-top: 4px;">LinkedIn: Ali Aman Nizami</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-tagline">Detect. Defend. Adapt. Secure.</span>
+        <span class="footer-copyright">&copy; 2026 AEGIS-7. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/website/js/aegis.js"></script>
+</body>
+</html>

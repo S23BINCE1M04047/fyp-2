@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — AEGIS-7</title>
+  <meta name="description" content="Get in touch with the AEGIS-7 aerospace technology and UAV research team for inquiries, research opportunities, or technical collaboration.">
+  <meta name="keywords" content="AEGIS-7, contact, UAV collaboration, aerospace research, drone technology inquiry">
+  <meta property="og:title" content="Contact — AEGIS-7">
+  <meta property="og:description" content="Let's build the future of aerospace technology. Contact the AEGIS-7 team.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/website/css/aegis.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════════════════ -->
+  <nav class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <div class="nav-brand-icon">A7</div>
+        <span class="nav-brand-text">AEGIS-7</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/technology">Technology</a></li>
+        <li><a href="/team">Our Team</a></li>
+        <li><a href="/future">Future</a></li>
+        <li><a href="/contact" class="active">Contact</a></li>
+        <li><a href="/simulation" class="nav-cta">Enter Simulation →</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE HEADER
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section section-dark page-header" style="padding-top: calc(var(--nav-height) + var(--section-pad));">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">Contact Us</span>
+        <h1 class="section-heading">Let's Build the Future of<br>Aerospace Technology.</h1>
+        <div class="section-divider"></div>
+        <p class="section-subheading">
+          Have a research opportunity, technical collaboration idea, or interest in AEGIS-7? Get in touch with our team.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       CONTACT GRID: INFO & FORM
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section section-darker" id="contact-section">
+    <div class="container">
+      <div class="contact-grid reveal">
+
+        <!-- Direct Contact Details -->
+        <div class="contact-info-block">
+          <div>
+            <h2 class="section-heading" style="font-size: 24px; margin-bottom: 8px;">Direct Communication</h2>
+            <p class="section-desc" style="font-size: 14px;">
+              Reach out directly to the project lead for research inquiries, academic collaboration, and technical demonstrations.
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-item-label">Phone</span>
+            <div class="contact-item-value">
+              <a href="tel:+923334968413">+92 333 4968413</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-item-label">Email</span>
+            <div class="contact-item-value">
+              <a href="mailto:amannizami60@gmail.com">amannizami60@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-item-label">LinkedIn</span>
+            <div class="contact-item-value" style="color: var(--white); font-size: 16px;">
+              Ali Aman Nizami
+              <!-- Actual profile URL will be linked once provided -->
+            </div>
+          </div>
+
+          <div class="contact-item" style="border-top: 1px solid var(--border-subtle); padding-top: 24px;">
+            <span class="contact-item-label">Location &amp; Supervision</span>
+            <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.6;">
+              Islamabad, Pakistan<br>
+              Supervised by Dr. Iftikhar Rasheed (Top 2% Scientist)
+            </p>
+          </div>
+        </div>
+
+        <!-- Working Contact Form -->
+        <div>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Full Name *</label>
+                <input type="text" id="contact-name" name="name" class="form-input" placeholder="e.g. Dr. Sarah Jenkins" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email Address *</label>
+                <input type="email" id="contact-email" name="email" class="form-input" placeholder="name@organization.com" required autocomplete="email">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-org" class="form-label">Organization (Optional)</label>
+                <input type="text" id="contact-org" name="organization" class="form-input" placeholder="University, Institute, or Firm" autocomplete="organization">
+              </div>
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject *</label>
+                <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="e.g. Research Collaboration Inquiry" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message *</label>
+              <textarea id="contact-message" name="message" class="form-textarea" placeholder="Detail your research interest, partnership concept, or technical question..." required></textarea>
+            </div>
+
+            <!-- Anti-spam honeypot (hidden from human operators) -->
+            <input type="text" id="contact-hp" name="_hp" style="display: none;" tabindex="-1" autocomplete="off">
+
+            <div id="form-status" class="form-status"></div>
+
+            <button type="submit" id="btn-submit-contact" class="btn-primary-lg form-submit">
+              <span>Send Message</span>
+              <span>→</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-text">AEGIS-7</div>
+          <p class="footer-brand-desc">
+            AI-Driven Surveillance Drone with Jamming Resilience and Self-Destruction Protocol.
+          </p>
+        </div>
+        <div>
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/technology">Technology</a></li>
+            <li><a href="/team">Our Team</a></li>
+            <li><a href="/future">Future</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/simulation">Enter Simulation</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Contact</div>
+          <div class="footer-contact-line"><a href="tel:+923334968413">+92 333 4968413</a></div>
+          <div class="footer-contact-line"><a href="mailto:amannizami60@gmail.com">amannizami60@gmail.com</a></div>
+          <div class="footer-contact-line" style="margin-top: 4px;">LinkedIn: Ali Aman Nizami</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-tagline">Detect. Defend. Adapt. Secure.</span>
+        <span class="footer-copyright">&copy; 2026 AEGIS-7. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/website/js/aegis.js"></script>
+</body>
+</html>

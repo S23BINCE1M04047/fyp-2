@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070d"/>
+      <stop offset="50%" stop-color="#0c1626"/>
+      <stop offset="100%" stop-color="#080f1d"/>
+    </linearGradient>
+    <linearGradient id="grid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20c5e8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#20c5e8" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  
+  <!-- Aerospace Grid Overlay -->
+  <g stroke="rgba(32, 197, 232, 0.08)" stroke-width="1">
+    <line x1="0" y1="200" x2="1280" y2="200"/>
+    <line x1="0" y1="400" x2="1280" y2="400"/>
+    <line x1="0" y1="600" x2="1280" y2="600"/>
+    <line x1="320" y1="0" x2="320" y2="800"/>
+    <line x1="640" y1="0" x2="640" y2="800"/>
+    <line x1="960" y1="0" x2="960" y2="800"/>
+  </g>
+
+  <!-- Reticle & Tech Elements -->
+  <circle cx="640" cy="400" r="224.00000000000003" fill="none" stroke="#20c5e8" stroke-opacity="0.2" stroke-dasharray="4,4"/>
+  <circle cx="640" cy="400" r="6" fill="#20c5e8"/>
+  <line x1="620" y1="400" x2="660" y2="400" stroke="#20c5e8" stroke-width="1.5"/>
+  <line x1="640" y1="380" x2="640" y2="420" stroke="#20c5e8" stroke-width="1.5"/>
+
+  <!-- Typography -->
+  <text x="640" y="480" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="20" font-weight="700" fill="#f0f4f8" letter-spacing="2">RESEARCH ANALYTICS & TRIALS</text>
+  <text x="640" y="510" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#20c5e8" letter-spacing="1.5">BENCHMARK SCENARIOS & EXPORTABLE DATASETS</text>
+  <text x="640" y="776" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#475569" letter-spacing="2">AEGIS-7 AUTONOMOUS AEROSPACE PLATFORM</text>
+</svg>

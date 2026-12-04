@@ -1,0 +1,103 @@
+/* ==========================================================================
+   AEGIS-7 Responsive & Presentation Layouts
+   Adapts desktop C2 console to smaller displays, half-screens, and presentation mode.
+   ========================================================================== */
+
+/* Fullscreen Presentation Mode Styles */
+body.presentation-mode .sidebar {
+  display: none !important;
+}
+
+body.presentation-mode .topbar {
+  background-color: rgba(17, 27, 43, 0.95);
+  border-bottom: 2px solid var(--color-cyan);
+}
+
+body.presentation-mode #btn-presentation-mode {
+  background-color: var(--color-cyan);
+  color: #080D17;
+  font-weight: 700;
+}
+
+/* Wide Desktop Screens (1440px and below) */
+@media (max-width: 1440px) {
+  .metrics-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Medium Desktop / Small Displays (1200px and below) */
+@media (max-width: 1200px) {
+  .dashboard-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-grid-dual {
+    grid-template-columns: 1fr;
+  }
+
+  .telemetry-ribbon {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablets and Half-Screen Windows (992px and below) */
+@media (max-width: 992px) {
+  :root {
+    --sidebar-width: 200px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .topbar-right .telemetry-indicator:not(:last-child) {
+    display: none;
+  }
+
+  .stream-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .stream-search-input {
+    width: 100%;
+  }
+}
+
+/* Mobile & Small Screens (768px and below) */
+@media (max-width: 768px) {
+  #app-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .nav-menu {
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 8px;
+  }
+
+  .nav-section-title {
+    display: none;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .telemetry-ribbon {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .notif-drawer {
+    width: 100%;
+    right: -100%;
+  }
+}

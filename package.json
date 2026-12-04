@@ -1,0 +1,27 @@
+{
+  "name": "aegis-7",
+  "version": "1.0.0",
+  "description": "AEGIS-7: AI-Driven Surveillance, Mission Intelligence and Communication Resilience Demonstrator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "demo": "node scripts/demoRunner.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "aerospace",
+    "surveillance",
+    "ai",
+    "computer-vision",
+    "resilience",
+    "simulation",
+    "uav"
+  ],
+  "author": "AEGIS-7 Research Team",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
