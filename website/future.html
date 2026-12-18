@@ -14,6 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/website/css/aegis.css">
+  <script>(function(){if(localStorage.getItem('aegis-theme')==='light')document.documentElement.setAttribute('data-theme','light');})();</script>
 </head>
 <body>
 
@@ -34,6 +35,12 @@
         <li><a href="/future" class="active">Future</a></li>
         <li><a href="/contact">Contact</a></li>
         <li><a href="/simulation" class="nav-cta">Enter Simulation →</a></li>
+        <li>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark or light mode" title="Toggle dark / light mode">
+            <span class="theme-toggle-icon" aria-hidden="true">☀️</span>
+            <span class="theme-toggle-label">Light</span>
+          </button>
+        </li>
       </ul>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>

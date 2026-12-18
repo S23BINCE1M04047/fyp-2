@@ -36,6 +36,9 @@ const elements = {
   navItems: document.querySelectorAll('.nav-item'),
   viewSections: document.querySelectorAll('.view-section'),
   btnPresentation: document.getElementById('btn-presentation-mode'),
+  btnThemeToggle: document.getElementById('btn-theme-toggle'),
+  themeToggleIcon: document.getElementById('theme-toggle-icon'),
+  themeToggleLabel: document.getElementById('theme-toggle-label'),
   btnOpenDiag: document.getElementById('btn-open-diagnostics'),
   btnTestFsm: document.getElementById('btn-test-fsm'),
   btnRefreshHealth: document.getElementById('btn-refresh-health'),
@@ -375,6 +378,29 @@ function setupEventListeners() {
  */
 document.addEventListener('DOMContentLoaded', () => {
   eventLog.addEvent('AEGIS-7 C2 Interface bootstrapping...', 'INFO', 'SYSTEM');
+  // Initialize Dark / Light Theme Toggle
+  const applyTheme = (theme) => {
+    const isLight = theme === 'light';
+    if (isLight) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    if (elements.themeToggleIcon) elements.themeToggleIcon.textContent = isLight ? '🌙' : '☀️';
+    if (elements.themeToggleLabel) elements.themeToggleLabel.textContent = isLight ? 'Dark' : 'Light';
+    if (elements.btnThemeToggle) elements.btnThemeToggle.setAttribute('aria-pressed', String(isLight));
+  };
+
+  applyTheme(localStorage.getItem('aegis-theme') === 'light' ? 'light' : 'dark');
+
+  if (elements.btnThemeToggle) {
+    elements.btnThemeToggle.addEventListener('click', () => {
+      const nextTheme = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      localStorage.setItem('aegis-theme', nextTheme);
+      applyTheme(nextTheme);
+    });
+  }
+
   setupEventListeners();
   updateClock();
   setInterval(updateClock, 1000);

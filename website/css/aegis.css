@@ -45,6 +45,62 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* --- Light Mode Theme --- */
+:root[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-tertiary: #e2e8f0;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafc;
+  --border-subtle: rgba(15, 23, 42, 0.12);
+  --border-active: rgba(2, 132, 199, 0.45);
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-dim: #94a3b8;
+
+  --cyan: #0284c7;
+  --cyan-glow: rgba(2, 132, 199, 0.12);
+  --cyan-bright: #0369a1;
+  --white: #0f172a;
+}
+
+:root[data-theme="light"] .site-nav {
+  background: rgba(248, 250, 252, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 1px 0 var(--border-subtle);
+}
+:root[data-theme="light"] .site-nav.scrolled {
+  background: rgba(248, 250, 252, 0.96);
+}
+:root[data-theme="light"] .nav-cta,
+:root[data-theme="light"] .nav-cta:hover {
+  color: #ffffff !important;
+}
+:root[data-theme="light"] .hero-title,
+:root[data-theme="light"] .hero-subtitle,
+:root[data-theme="light"] .hero-desc,
+:root[data-theme="light"] .hero-scroll-indicator,
+:root[data-theme="light"] .showcase-overlay h3,
+:root[data-theme="light"] .showcase-overlay p {
+  color: #f8fafc;
+}
+:root[data-theme="light"] .hero .btn-outline-lg {
+  color: #f8fafc;
+  border-color: rgba(248, 250, 252, 0.5);
+}
+:root[data-theme="light"] .hero .btn-outline-lg:hover {
+  background: rgba(248, 250, 252, 0.15);
+  border-color: #f8fafc;
+}
+@media (max-width: 768px) {
+  :root[data-theme="light"] .nav-links.open {
+    background: rgba(248, 250, 252, 0.98);
+  }
+}
+
 html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
@@ -208,6 +264,34 @@ img { max-width: 100%; display: block; }
   background: var(--cyan-bright);
   color: var(--bg-primary) !important;
   transform: translateY(-1px);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.25s ease, background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+.theme-toggle:hover {
+  border-color: var(--border-active);
+  background: var(--bg-card-hover);
+  transform: translateY(-1px);
+}
+.theme-toggle-icon {
+  font-size: 13px;
+  line-height: 1;
 }
 
 /* Mobile Nav Toggle */

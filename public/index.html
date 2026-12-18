@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>(function(){if(localStorage.getItem('aegis-theme')==='light')document.documentElement.setAttribute('data-theme','light');})();</script>
 </head>
 <body>
   <div id="app-container">
@@ -145,6 +146,12 @@
           <!-- Competition Showcase Mode Trigger -->
           <button id="btn-showcase-walkthrough" class="btn btn-primary" title="Launch Automated Competition Showcase Walkthrough" style="background: linear-gradient(135deg, #1070e5 0%, #20c5e8 100%); border-color: #20c5e8; color: #fff; font-weight: 700; font-size: 11px; padding: 5px 12px;">
             <span>✨ Competition Showcase</span>
+          </button>
+
+          <!-- Dark / Light Theme Toggle -->
+          <button id="btn-theme-toggle" class="btn btn-outline" aria-label="Toggle dark or light mode" title="Toggle Dark / Light Mode">
+            <span id="theme-toggle-icon">☀️</span>
+            <span id="theme-toggle-label">Light</span>
           </button>
 
           <!-- Presentation Mode Trigger -->

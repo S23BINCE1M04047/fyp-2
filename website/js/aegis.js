@@ -6,6 +6,35 @@
 (function () {
   'use strict';
 
+  // --- 0. Dark / Light Theme Toggle ---
+  const themeToggleBtn = document.getElementById('theme-toggle');
+  const applyTheme = (theme) => {
+    const isLight = theme === 'light';
+    if (isLight) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    if (themeToggleBtn) {
+      const iconEl = themeToggleBtn.querySelector('.theme-toggle-icon');
+      const labelEl = themeToggleBtn.querySelector('.theme-toggle-label');
+      if (iconEl) iconEl.textContent = isLight ? '🌙' : '☀️';
+      if (labelEl) labelEl.textContent = isLight ? 'Dark' : 'Light';
+      themeToggleBtn.setAttribute('aria-pressed', String(isLight));
+    }
+  };
+
+  const savedTheme = localStorage.getItem('aegis-theme') === 'light' ? 'light' : 'dark';
+  applyTheme(savedTheme);
+
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+      const nextTheme = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      localStorage.setItem('aegis-theme', nextTheme);
+      applyTheme(nextTheme);
+    });
+  }
+
   // --- 1. Sticky Navigation on Scroll ---
   const nav = document.getElementById('site-nav');
   if (nav) {

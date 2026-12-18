@@ -30,6 +30,45 @@
   --topbar-height: 64px;
 }
 
+/* Light Mode Theme Overrides */
+:root[data-theme="light"] {
+  --bg-primary: #F1F5F9;
+  --bg-panel: #FFFFFF;
+  --bg-secondary: #E2E8F0;
+  --bg-card-hover: #F8FAFC;
+
+  --color-cyan: #0284C7;
+  --color-cyan-glow: rgba(2, 132, 199, 0.14);
+  --color-blue: #2563EB;
+  --color-green: #16A34A;
+  --color-amber: #D97706;
+  --color-red: #DC2626;
+
+  --text-primary: #0F172A;
+  --text-muted: #475569;
+  --text-dim: #64748B;
+
+  --border-subtle: #CBD5E1;
+  --border-focus: #2563EB;
+}
+
+:root[data-theme="light"] .brand-icon,
+:root[data-theme="light"] .btn-primary {
+  color: #FFFFFF;
+}
+
+:root[data-theme="light"] .sidebar-footer,
+:root[data-theme="light"] .telemetry-indicator,
+:root[data-theme="light"] .event-log-list {
+  background-color: var(--bg-secondary);
+}
+
+:root[data-theme="light"] .notification-drawer,
+:root[data-theme="light"] .toast,
+:root[data-theme="light"] .flight-mode-card:hover {
+  background: rgba(255, 255, 255, 0.96);
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
