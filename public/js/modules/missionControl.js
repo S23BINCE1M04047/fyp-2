@@ -487,12 +487,19 @@ class MissionControlModule {
    */
   updateSpeedUI(multiplier, speedMps) {
     this.speedMultiplier = multiplier;
+    document.querySelectorAll('.speed-preset-btn').forEach(b => {
+      b.classList.toggle('active', parseFloat(b.dataset.speed) === multiplier);
+    });
     const readout = document.getElementById('mc-speed-readout');
     if (readout) {
       readout.textContent = `${multiplier.toFixed(1)}x Multiplier — ${speedMps.toFixed(1)} m/s Ground Velocity`;
     }
     const slider = document.getElementById('slider-drone-speed');
     if (slider) slider.value = multiplier;
+    const slider3d = document.getElementById('slider-3d-speed');
+    if (slider3d) slider3d.value = multiplier;
+    const label3d = document.getElementById('sim3d-speed-label');
+    if (label3d) label3d.textContent = `${multiplier.toFixed(1)}x (${Math.round(speedMps)} m/s)`;
   }
 
   /**

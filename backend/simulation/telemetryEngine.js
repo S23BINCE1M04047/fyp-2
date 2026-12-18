@@ -209,6 +209,15 @@ class TelemetryEngine extends EventEmitter {
         this.setRFProfile('RECOVERING');
         break;
 
+      case STATES.CAUTION:
+        this.telemetry.speedMps = 0.0;
+        this.telemetry.climbRateMps = 0.0;
+        this.telemetry.battery.consumptionRatePctPerMin = simulationConfig.battery.idleDischargePerMin;
+        if (this.missionEngine) {
+          this.missionEngine.stopTimer();
+        }
+        break;
+
       case STATES.IDLE:
       case 'DESTROYED':
       case STATES.SIMULATED_SHUTDOWN:
@@ -294,10 +303,10 @@ class TelemetryEngine extends EventEmitter {
   }
 
   /**
-   * Set dynamic speed multiplier (0.5x, 1x, 1.5x, 2x, 3x, etc.)
+   * Set dynamic speed multiplier (0.5x, 1x, 1.5x, 2x, 3x, 5x, 10x)
    */
   setSpeedMultiplier(multiplier) {
-    const val = Math.max(0.1, Math.min(5.0, parseFloat(multiplier) || 1.0));
+    const val = Math.max(0.1, Math.min(10.0, parseFloat(multiplier) || 1.0));
     this.speedMultiplier = val;
     this.telemetry.speedMultiplier = val;
     this.emit('speed:change', { multiplier: val });
@@ -645,13 +654,17 @@ class TelemetryEngine extends EventEmitter {
       gpsOffsetLon: 0.0
     };
 
-    if (flyingStates.includes(currentState)) {
+    if (flyingStates.includes(currentState) && currentState !== STATES.CAUTION) {
       let desiredSpeed = simulationConfig.flightLimits.nominalSpeedMps * this.speedMultiplier;
-      desiredSpeed = Math.min(desiredSpeed, simulationConfig.flightLimits.maxSpeedMps);
-      this.telemetry.speedMps = Math.min(desiredSpeed, damageEffects.speedCapMps);
+      if (this.speedMultiplier <= 2.0) {
+        desiredSpeed = Math.min(desiredSpeed, simulationConfig.flightLimits.maxSpeedMps);
+      }
+      const dmgCap = damageEffects.speedCapMps < 18.0 ? damageEffects.speedCapMps : Infinity;
+      this.telemetry.speedMps = Math.min(desiredSpeed, dmgCap);
     } else if (currentState === STATES.RETURN_HOME) {
       let desiredSpeed = simulationConfig.flightLimits.maxSpeedMps * this.speedMultiplier;
-      this.telemetry.speedMps = Math.min(desiredSpeed, damageEffects.speedCapMps);
+      const dmgCap = damageEffects.speedCapMps < 18.0 ? damageEffects.speedCapMps : Infinity;
+      this.telemetry.speedMps = Math.min(desiredSpeed, dmgCap);
     } else {
       this.telemetry.speedMps = 0.0;
     }
@@ -756,7 +769,7 @@ class TelemetryEngine extends EventEmitter {
       }
 
       // Check waypoint arrival in AUTO_PATROL
-      if (this.flightMode === 'AUTO_PATROL' && this.missionEngine && flyingStates.includes(currentState)) {
+      if (this.flightMode === 'AUTO_PATROL' && this.missionEngine && flyingStates.includes(currentState) && currentState !== STATES.CAUTION) {
         this.missionEngine.checkWaypointArrival(this.telemetry.position.lat, this.telemetry.position.lon);
         this.telemetry.currentWaypointIndex = this.missionEngine.currentWaypointIndex;
         this.telemetry.totalWaypoints = this.missionEngine.waypoints.length;

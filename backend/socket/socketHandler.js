@@ -281,6 +281,9 @@ function setupSocketHandler(io) {
     // 5. Command: Mission Pause
     socket.on(SOCKET_EVENTS.CMD_MISSION_PAUSE, (callback) => {
       const res = stateMachine.transitionTo(STATES.CAUTION, 'Mission paused by operator');
+      if (res && res.success) {
+        io.emit(SOCKET_EVENTS.TELEMETRY_UPDATE, telemetryEngine.getTelemetry());
+      }
       if (typeof callback === 'function') callback(res);
     });
 
